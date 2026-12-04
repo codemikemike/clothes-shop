@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Accepted | S02 | S02 (AI, not independent) | Initial version; Go in RC-012 | pending |
+| 2026-12-04 | Accepted | S02 | S02 (AI, not independent) | Initial version; Go in RC-012 | [bee994c] |
 
 ---
 
@@ -75,3 +75,4 @@ Beskyttet administrationsområde med MFA: produkter og varianter, billedupload, 
 [BC-001]: ../business-case.md
 [SA-001]: ../stakeholder-analysis.md
 [PP-001]: ../project-plan.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f

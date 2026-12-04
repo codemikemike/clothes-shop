@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | pending |
+| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | [bee994c] |
 
 ---
 
@@ -72,3 +72,4 @@ No instance yet of KPI, BMC, BPMN, RA, US, UCD, UC, DM, SSD, OC, SD, DCD, ERD, T
 ---
 
 [BC-001]: ../business-case.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f

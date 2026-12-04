@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Accepted | S02 | S02 (AI, not independent) | Initial version; Go in RC-004 (autonomous, not independent) | pending |
+| 2026-12-04 | Accepted | S02 | S02 (AI, not independent) | Initial version; Go in RC-004 (autonomous, not independent) | [bee994c] |
 
 ---
 
@@ -86,3 +86,4 @@ Next review: 2027-06-04. An earlier review follows a profile change, an incident
 [BC-001]: ../business-case.md
 [SA-001]: ../stakeholder-analysis.md
 [PP-001]: ../project-plan.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f

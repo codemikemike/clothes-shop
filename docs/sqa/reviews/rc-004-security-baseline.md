@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | pending |
+| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | [bee994c] |
 
 ---
 
@@ -55,3 +55,4 @@ Go — every Mandatory criterion passes; Optional findings have action items. Mo
 
 [SBL-001]: ../../security/security-baseline.md
 [QC-SBL-001]: ../../../framework/qc/artifacts/qc-security-baseline.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f

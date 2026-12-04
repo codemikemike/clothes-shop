@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Accepted | S02 | S01 (Product Owner accepts) | Initial version; Go in RC-005; accepted by S01 | pending |
+| 2026-12-04 | Accepted | S02 | S01 (Product Owner accepts) | Initial version; Go in RC-005; accepted by S01 | [bee994c] |
 
 ---
 
@@ -124,3 +124,4 @@ Ved No-Go rettes fejlene og gateway'en reviewes igen; de efterfølgende gateways
 [MIL-006]: ./milestones/mil-006-betaling-ordrer-lager.md
 [MIL-007]: ./milestones/mil-007-administration.md
 [MIL-008]: ./milestones/mil-008-drift-og-lancering.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f

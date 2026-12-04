@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | pending |
+| 2026-12-04 | Proposed | S02 | S02 (AI, not independent) | Initial version | [bee994c] |
 
 ---
 
@@ -68,3 +68,4 @@ Go — every Mandatory criterion passes; QC-LANG-001 criteria 3, 5 and 9 confirm
 [BC-001]: ../../business-case.md
 [QC-BC-001]: ../../../framework/qc/artifacts/qc-business-case.md
 [QC-LANG-001]: ../../../framework/qc/artifacts/qc-language-domain.md
+[bee994c]: https://git.tirsystem.com/MikeMike/clothes-shop/commit/bee994cb319b8bdb682a6e245564fe271ed4c57f
