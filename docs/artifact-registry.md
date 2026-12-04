@@ -11,8 +11,14 @@ document of a type. `Primary File` may contain a glob (e.g.
 
 | Short Name | Artifact Type | Primary File | Next Available Version |
 | --- | --- | --- | --- |
-| BC | Business Case | docs/business-case.md | 001 |
-| SA | Stakeholder Analysis | docs/stakeholder-analysis.md | 001 |
+| BC | Business Case | docs/business-case.md | 002 |
+| SA | Stakeholder Analysis | docs/stakeholder-analysis.md | 002 |
+| DICT | Domain Dictionary (PO and IT terms) | docs/dictionary.md | 002 |
+| SBL | Security Baseline | docs/security/security-baseline.md | 002 |
+| PP | Project Plan | docs/project-plan.md | 002 |
+| MIL | Milestone / Gateway | docs/milestones/mil-*.md | 009 |
+| RC | SQA Review Record | docs/sqa/reviews/rc-*.md | 014 |
+| TM | Traceability Matrix | docs/sqa/traceability-matrix.md | 002 |
 
 ## Languages
 
@@ -23,8 +29,8 @@ exists once, in that language, under its normal name (`business-case.md`); the
 
 | Setting | Value |
 | --- | --- |
-| PO language | <language code, e.g. da> |
-| PO domain | <value from the domain list below, e.g. it> |
+| PO language | da |
+| PO domain | marketing |
 | High-level register | IT Executive English |
 | Technical register | IT Professional English |
 | Wiki languages | en and the PO language, at least (`framework/process/wiki.md`) |
@@ -40,6 +46,7 @@ reviewer can see at once which professional vocabulary a document uses.
 | it | Software and IT |
 | medical | Healthcare and medical devices |
 | construction | Construction and civil engineering |
+| marketing | Marketing, branding and retail (e-commerce) |
 
 | Artifact types | Register | Written in the PO language |
 | --- | --- | --- |
