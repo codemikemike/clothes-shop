@@ -19,6 +19,8 @@ document of a type. `Primary File` may contain a glob (e.g.
 | MIL | Milestone / Gateway | docs/milestones/mil-*.md | 009 |
 | RC | SQA Review Record | docs/sqa/reviews/rc-*.md | 014 |
 | TM | Traceability Matrix | docs/sqa/traceability-matrix.md | 002 |
+| US | User Story | docs/user-stories.md | 002 |
+| UCD | Use Case Diagram | docs/use-case-diagram.md | 002 |
 
 ## Languages
 
